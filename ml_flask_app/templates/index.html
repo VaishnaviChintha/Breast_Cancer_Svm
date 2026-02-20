@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Breast Cancer Detection</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f8;
+            text-align: center;
+            margin-top: 60px;
+        }
+        input {
+            padding: 8px;
+            margin: 6px;
+            width: 260px;
+        }
+        button {
+            padding: 10px 25px;
+            background-color: #2c7be5;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Breast Cancer Detection System</h2>
+
+<form action="/predict" method="post">
+    <input type="text" name="f1" placeholder="Mean Radius" required><br>
+    <input type="text" name="f2" placeholder="Mean Texture" required><br>
+    <input type="text" name="f3" placeholder="Mean Perimeter" required><br>
+    <input type="text" name="f4" placeholder="Mean Area" required><br>
+    <input type="text" name="f5" placeholder="Mean Smoothness" required><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
